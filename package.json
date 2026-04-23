@@ -1,6 +1,6 @@
 {
   "name": "expo-push-notification-module-provider",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Expo Push Notification provider for Medusa v2",
   "author": "ahgentil",
   "license": "MIT",
